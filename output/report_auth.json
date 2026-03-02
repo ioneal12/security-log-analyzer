@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "log_type": "auth",
+    "log_file": "logs/sample_auth.log"
+  },
+  "stats": {
+    "total_events": 11,
+    "flagged_events": 2,
+    "unique_suspicious_ips": 2
+  },
+  "risk": {
+    "score": 15,
+    "level": "MEDIUM"
+  },
+  "top_suspicious_ips": [
+    [
+      "203.0.113.5",
+      1
+    ],
+    [
+      "198.51.100.9",
+      1
+    ]
+  ],
+  "flagged": [
+    {
+      "ts": "2026-02-27 10:12:11",
+      "ip": "203.0.113.5",
+      "category": "AUTH_BRUTE_FORCE",
+      "severity": "HIGH",
+      "summary": "6 failed SSH logins within 10 min (users: admin, ivonne, root)",
+      "evidence": [
+        "Feb 27 10:12:01 host sshd[123]: Failed password for invalid user admin from 203.0.113.5 port 55212 ssh2",
+        "Feb 27 10:12:03 host sshd[123]: Failed password for invalid user admin from 203.0.113.5 port 55213 ssh2",
+        "Feb 27 10:12:05 host sshd[123]: Failed password for root from 203.0.113.5 port 55214 ssh2",
+        "Feb 27 10:12:07 host sshd[123]: Failed password for root from 203.0.113.5 port 55215 ssh2",
+        "Feb 27 10:12:09 host sshd[123]: Failed password for ivonne from 203.0.113.5 port 55216 ssh2",
+        "Feb 27 10:12:11 host sshd[123]: Failed password for ivonne from 203.0.113.5 port 55217 ssh2"
+      ]
+    },
+    {
+      "ts": "2026-02-27 10:20:16",
+      "ip": "198.51.100.9",
+      "category": "AUTH_PASSWORD_SPRAYING",
+      "severity": "MEDIUM",
+      "summary": "Failed SSH logins for 4 usernames within 15 min",
+      "evidence": [
+        "Feb 27 10:20:10 host sshd[123]: Failed password for invalid user test from 198.51.100.9 port 40423 ssh2",
+        "Feb 27 10:20:12 host sshd[123]: Failed password for invalid user guest from 198.51.100.9 port 40424 ssh2",
+        "Feb 27 10:20:14 host sshd[123]: Failed password for invalid user support from 198.51.100.9 port 40425 ssh2",
+        "Feb 27 10:20:16 host sshd[123]: Failed password for invalid user deploy from 198.51.100.9 port 40426 ssh2"
+      ]
+    }
+  ]
+}

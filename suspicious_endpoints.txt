@@ -1,0 +1,13 @@
+# One endpoint per line. Use * for prefix matching.
+# /admin
+# /.env
+# /wp-login.php
+# /.git*
+# /phpmyadmin*
+/admin
+/.env
+/wp-login.php
+/.git*
+/phpmyadmin*
+/config*
+/wp-admin*

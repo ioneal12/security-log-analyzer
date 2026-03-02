@@ -1,0 +1,6 @@
+ts,ip,category,severity,summary,evidence
+2026-02-27 10:20:01,203.0.113.5,SENSITIVE_ENDPOINT_HIT,HIGH,Request to suspicious endpoint: /wp-login.php,GET /wp-login.php -> 404
+2026-02-27 10:20:02,203.0.113.5,SENSITIVE_ENDPOINT_HIT,HIGH,Request to suspicious endpoint: /wp-admin,GET /wp-admin -> 404
+2026-02-27 10:20:03,203.0.113.5,SENSITIVE_ENDPOINT_HIT,HIGH,Request to suspicious endpoint: /.env,GET /.env -> 404
+2026-02-27 10:20:04,203.0.113.5,SENSITIVE_ENDPOINT_HIT,HIGH,Request to suspicious endpoint: /phpmyadmin,GET /phpmyadmin -> 404
+2026-02-27 10:20:05,203.0.113.5,SENSITIVE_ENDPOINT_HIT,HIGH,Request to suspicious endpoint: /.git/config,GET /.git/config -> 404

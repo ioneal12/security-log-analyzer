@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "log_type": "apache",
+    "log_file": "logs/sample_access.log"
+  },
+  "stats": {
+    "total_events": 10,
+    "flagged_events": 5,
+    "unique_suspicious_ips": 1
+  },
+  "risk": {
+    "score": 50,
+    "level": "HIGH"
+  },
+  "top_suspicious_ips": [
+    [
+      "203.0.113.5",
+      5
+    ]
+  ],
+  "flagged": [
+    {
+      "ts": "2026-02-27 10:20:01",
+      "ip": "203.0.113.5",
+      "category": "SENSITIVE_ENDPOINT_HIT",
+      "severity": "HIGH",
+      "summary": "Request to suspicious endpoint: /wp-login.php",
+      "evidence": [
+        "GET /wp-login.php -> 404"
+      ]
+    },
+    {
+      "ts": "2026-02-27 10:20:02",
+      "ip": "203.0.113.5",
+      "category": "SENSITIVE_ENDPOINT_HIT",
+      "severity": "HIGH",
+      "summary": "Request to suspicious endpoint: /wp-admin",
+      "evidence": [
+        "GET /wp-admin -> 404"
+      ]
+    },
+    {
+      "ts": "2026-02-27 10:20:03",
+      "ip": "203.0.113.5",
+      "category": "SENSITIVE_ENDPOINT_HIT",
+      "severity": "HIGH",
+      "summary": "Request to suspicious endpoint: /.env",
+      "evidence": [
+        "GET /.env -> 404"
+      ]
+    },
+    {
+      "ts": "2026-02-27 10:20:04",
+      "ip": "203.0.113.5",
+      "category": "SENSITIVE_ENDPOINT_HIT",
+      "severity": "HIGH",
+      "summary": "Request to suspicious endpoint: /phpmyadmin",
+      "evidence": [
+        "GET /phpmyadmin -> 404"
+      ]
+    },
+    {
+      "ts": "2026-02-27 10:20:05",
+      "ip": "203.0.113.5",
+      "category": "SENSITIVE_ENDPOINT_HIT",
+      "severity": "HIGH",
+      "summary": "Request to suspicious endpoint: /.git/config",
+      "evidence": [
+        "GET /.git/config -> 404"
+      ]
+    }
+  ]
+}
